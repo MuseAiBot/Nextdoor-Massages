@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Nextdoor-Massages&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Nextdoor-Massages banner" />
+# Nextdoor-Massages
+> Nextdoor Massages — a static, read-only showcase of the FED-SPA board's verified mugshot and arrest-story posts.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+
+---
+
 # Nextdoor Massages
 
 Public showcase of the **Nextdoor Massages** community board (FED-SPA — Florida Spa
