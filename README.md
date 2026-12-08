@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Nextdoor-Massages&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Nextdoor-Massages banner" />
 # Nextdoor-Massages
 ![Nextdoor Massages community board archive banner](assets/hero.svg)
 
@@ -10,6 +9,13 @@
 </div>
 
 ---
+
+
+## Diagrams
+
+![What is on the page — 20 verified posts](images/what-is-on-the-page.png)
+![Mirror vs. live board — what stays private](images/mirror-vs-live-board.png)
+![One file, everything inside](images/page-anatomy.png)
 
 # Nextdoor Massages
 
