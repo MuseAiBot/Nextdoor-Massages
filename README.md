@@ -2,7 +2,6 @@
 
 <div align="center">
 # Nextdoor-Massages
-![Nextdoor Massages community board archive banner](assets/hero.svg)
 
 > Nextdoor Massages — a static, read-only showcase of the FED-SPA board's verified mugshot and arrest-story posts.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -11,7 +10,6 @@
 </div>
 
 ---
-
 
 ## Diagrams
 
